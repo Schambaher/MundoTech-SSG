@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- font family css -->
+    <!-- INTER -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- SPACE GROTESK -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- materialize icons -->
+     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- NORMALIZE.CSS -->
+    <link rel="stylesheet" href="css/normalize.css">
+    
+    <!-- STYLES.CSS -->
+    <link rel="stylesheet" href="css/index.css">
+
+    <title>Mundo Tech</title>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-main container">
+            <p class="header-logo"><span>Mundo</span> Tech</p>
+            <button class="button-header">Categorias</button>
+            <form class="header-search">
+                <input type="text" placeholder="Buscar productos...">
+            </form>
+            <nav class="header-nav">
+                <p><a href="login.html">Ingresar</a></p>
+                <p><a href="register.html">Crear Cuenta</a></p>
+                <p>Carrito</p>
+            </nav> 
+        </div>
+        <div id="header-categories" class="header-categories">
+            <ul id="header-categories-list">
+                <!-- <li><a href="#">Inicio</a></li>
+                <li><a href="#">Audio</a></li>
+                <li><a href="#">Celulares</a></li>
+                <li><a href="#">Gamer</a></li>
+                <li><a href="#">Computadoras</a></li>
+                <li><a href="#">Smart Home</a></li>
+                <li><a href="#">Electrodomesticos</a></li> -->
+            </ul>
+        </div>
+        </div>
+    </header>
+
+    <main class="category-main container">
+        <p> <a href="index.html">Inicio</a></p>
+
+        <h1 id="category-title" class="category-title"></h1>
+
+        <section id="category-products" class="category-products">
+            <!-- <div class="category-product">
+                <div class="category-product-image">
+                    <img src="image/Alfombrilla XL de tela gris carbón-6.png" alt="">
+                </div>
+                <p class="category-product-cat">gamer</p>
+                <p class="category-product-title">Alfombrilla XL de tela gris carbón</p>
+                <p class="category-product-price">S/ 49.99</p>
+                <button class="better-button">Agregar Al carrito</button>
+            </div> -->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content container">
+            <p class="header-logo"><span>Mundo</span> Tech</p>
+            <p>&copy; 2023 Mundo Tech. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script defer type="module" src="./js/header.js"></script>
+    <script defer type="module" src="./js/category.js"></script>
+    <script defer type="module" src="./js/script.js"></script>
+</body>
+</html>

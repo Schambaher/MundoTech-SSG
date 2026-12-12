@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- font family css -->
+    <!-- INTER -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- SPACE GROTESK -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- materialize icons -->
+     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- normalize.css -->
+    <link rel="stylesheet"  href="css/normalize.css">
+    
+    <!-- styles.css -->
+    <link rel="stylesheet" href="css/pasarela.css">
+
+
+    <title>Pasarela de pagos</title>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content container">
+            <a class="header-logo" href="#inicio.html">
+                <h1>Mundo <span>Tech</span></h1>
+            </a>
+            <p class="header-text">Checkout · Tecnología a un paso de ti</p>
+        </div>
+    </header>
+
+    <main class="payment container">
+
+        <div class="payment-header">
+            <nav class="payment-main">
+                <ul class="payment-main-buttons">
+                    <li class="payment-main-button">
+                        <button class="payment-button active-button">1. resumen <i class="material-icons">arrow_forward</i></button>
+                    </li>
+                    <li class="payment-main-button">
+                        <button class="payment-button">2. pago <i class="material-icons">arrow_forward</i></button>
+                    </li>
+                    <li class="payment-main-button">
+                        <button class="payment-button">3. confirmación <i class="material-icons">arrow_forward</i></button>
+                    </li>
+                    
+                </ul>
+            </nav>
+        </div>
+
+
+        <div class="payment-summary">
+
+            <div class="summary-header">
+                <h3>checkout / resumen</h3>
+                <h2>todo listo para dar el siguiente paso</h2>
+                <p>confirma tus productos y la entrega antes de pagar</p>
+            </div>
+
+            <div class="summary-products">
+                <h2 class="summary-products-title">Tus productos</h2>
+                <div class="summary-product">
+                    <div class="summary-product-image">
+                        <img src="./image/laptop.webp" alt="laptop venta">
+                    </div>
+                    <div class="summary-product-info">
+                        <h3>Laptop Lenovo thinkpad</h3>
+                        <p>Intel Core i5 · RAM 16 GB · SSD</p>
+                        <p>512 RAM</p>
+                        <p>Color plata - cantidad 1</p>
+                        <p>S/ 3.000</p>
+                    </div>
+                </div>
+                <div class="summary-product">
+                    <div class="summary-product-image">
+                        <img src="./image/iphone.jpg" alt="Iphone 18 pro max">
+                    </div>
+                    <div class="summary-product-info">
+                        <h3>Ihpne 17 pro max</h3>
+                        <p>Chip Apple A19 pro</p>
+                        <p>512 GB</p>
+                        <p>Color plata - cantidad 1</p>
+                        <p>S/ 7.500</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="summary-delivery">
+                <h2 class="summary-delivery-title">
+                    Entrega y contacto
+                    <a href="#">Editar</a>
+                </h2>
+                <div class="summary-delivery-info">
+                    <p class="summary-delivery-info-customer">Sebastian Schambaher</p>
+                    <p class="summary-delivery-info-adress">Av. Paseo de la Republica 301</p>
+                    <p class="summary-delivery-info-mail">example@gmail.com</p>
+                    <p class="summary-delivery-info-delivery">
+                        <i class="material-icons">directions_car</i>
+                        Entrega estimada 2 a 3 dias
+                    </p>
+                </div>
+            </div>
+
+            <div class="summary-buys">
+
+                <h2 class="summary-buys-title">Total de tu compra</h2>
+                <div class="summary-buys-parcial">
+                    <p>Producto: <span>S/. 10.500</span></p>
+                    <p>Envio: <span>S/. 30</span></p>
+                </div>
+
+                <div class="summary-buys-total">
+                    <p>total: <span>S/. 10.530</span></p>
+                    <p>Impuestos incluidos</p>
+                    <button>Continuar al pago
+                        <i class="material-icons">arrow_forward</i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-copy">Mundo Tech <span>tecnologia que va contigo</span></p>
+        </div>
+    </footer>
+    
+</body>
+</html>
